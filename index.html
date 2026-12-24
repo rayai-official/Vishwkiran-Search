@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071326">
+<title>Vishwkiran Search</title>
+<style>
+:root{--bg:#071326;--panel:#0d1d35;--line:#1d3557;--text:#eef5ff;--muted:#9db0ca;--blue:#28a9ff;--orange:#ff8a24}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 8%,#15345b 0,#071326 46%,#050d1a 100%);color:var(--text);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif;min-height:100vh}
+.wrap{max-width:980px;margin:auto;padding:34px 20px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:11px;font-weight:750;font-size:20px;letter-spacing:.2px}.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#16b9ff,#1761d6 55%,#ff8a24);display:grid;place-items:center;color:white;font-size:26px;font-weight:900;box-shadow:0 8px 30px #138bff44}.pill{font-size:12px;color:#a8c5e7;border:1px solid #28466c;border-radius:99px;padding:6px 11px}
+.hero{text-align:center;margin:75px auto 34px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 12px;letter-spacing:-1.8px}.hero h1 span{background:linear-gradient(90deg,#48c5ff,#fff 45%,#ff9a35);background-clip:text;color:transparent}.hero p{color:var(--muted);margin:0}
+.searchbox{max-width:760px;margin:0 auto;background:#0d1b30;border:1px solid #2a4669;border-radius:19px;padding:8px;display:flex;gap:8px;box-shadow:0 20px 70px #0006}.searchbox input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:white;padding:13px 15px;font-size:16px}.searchbox button{border:0;border-radius:13px;padding:0 22px;color:#071326;background:linear-gradient(120deg,#42c6ff,#ff9a35);font-weight:800;cursor:pointer}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px auto 34px}.tab{background:#0b1b30;color:#b7c9df;border:1px solid #203b5e;padding:9px 17px;border-radius:99px;cursor:pointer}.tab.active{color:#fff;border-color:#299fe9;background:#12345a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;max-width:760px;margin:0 auto}.card{background:linear-gradient(145deg,#10233e,#0a172a);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--text);display:block;transition:.18s}.card:hover{transform:translateY(-2px);border-color:#368bd0}.ico{font-size:22px;margin-bottom:7px}.card strong{display:block}.card small{color:var(--muted)}.section{max-width:760px;margin:34px auto 0}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section h2{font-size:15px;margin:0;color:#c8d8ec}.clear{background:none;border:0;color:#79bfff;cursor:pointer}.history{display:flex;gap:8px;flex-wrap:wrap}.history button{background:#0b1b30;border:1px solid #203b5e;color:#c9d9ed;border-radius:99px;padding:7px 12px;cursor:pointer}.browse{max-width:760px;margin:30px auto 0;padding:16px;border:1px solid var(--line);background:#0a192d;border-radius:16px}.browse label{display:block;color:#c8d8ec;font-weight:700;margin-bottom:9px}.browsebar{display:flex;gap:8px}.browse input{flex:1;min-width:0;background:#071326;border:1px solid #294464;border-radius:10px;color:white;padding:12px}.browse button{background:#1b8de0;border:0;border-radius:10px;color:white;font-weight:700;padding:0 16px;cursor:pointer}.note{max-width:760px;margin:25px auto 0;color:#8197b3;font-size:12px;text-align:center}.empty{color:#8095af;font-size:13px}
+@media(max-width:620px){.wrap{padding:20px 14px 40px}.hero{margin:62px auto 28px}.grid{grid-template-columns:repeat(2,1fr)}.searchbox button{padding:0 15px}.pill{display:none}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="mark">V</div>Vishwkiran</div><div class="pill">Independent Search Portal</div></header>
+<section class="hero"><h1>Explore the <span>web.</span></h1><p>Search across the web and open websites from one place.</p></section>
+<form class="searchbox" id="searchForm"><input id="q" type="search" placeholder="Search anything on the web…" autocomplete="off" aria-label="Search the web"><button type="submit">Search ↗</button></form>
+<nav class="tabs" aria-label="Search categories"><button class="tab active" data-kind="web">Web</button><button class="tab" data-kind="images">Images</button><button class="tab" data-kind="news">News</button><button class="tab" data-kind="videos">Videos</button></nav>
+<section class="grid" aria-label="Quick links">
+<a class="card" href="https://www.wikipedia.org/" target="_blank" rel="noopener"><div class="ico">📚</div><strong>Wikipedia</strong><small>Knowledge and reference</small></a>
+<a class="card" href="https://www.youtube.com/" target="_blank" rel="noopener"><div class="ico">▶️</div><strong>YouTube</strong><small>Videos and learning</small></a>
+<a class="card" href="https://github.com/" target="_blank" rel="noopener"><div class="ico">💻</div><strong>GitHub</strong><small>Code and projects</small></a>
+<a class="card" href="https://www.google.com/" target="_blank" rel="noopener"><div class="ico">🔎</div><strong>Google</strong><small>Web search</small></a>
+<a class="card" href="https://www.reddit.com/" target="_blank" rel="noopener"><div class="ico">💬</div><strong>Reddit</strong><small>Communities and discussion</small></a>
+<a class="card" href="https://www.archive.org/" target="_blank" rel="noopener"><div class="ico">🗂️</div><strong>Internet Archive</strong><small>Digital library</small></a>
+</section>
+<section class="browse"><label for="url">Open a website</label><form class="browsebar" id="browseForm"><input id="url" type="text" placeholder="Enter a website, e.g. example.com"><button type="submit">Open ↗</button></form></section>
+<section class="section"><div class="sectionhead"><h2>Recent searches</h2><button class="clear" id="clear">Clear history</button></div><div class="history" id="history"><span class="empty">Your recent searches will appear here.</span></div></section>
+<p class="note">Search results are provided by DuckDuckGo. Opening a website launches it in a new browser tab. This lightweight version does not proxy or embed third-party websites.</p>
+</main>
+<script>
+let kind='web';
+const q=document.getElementById('q'), historyEl=document.getElementById('history');
+function search(term, category=kind){term=term.trim();if(!term)return;let items=JSON.parse(localStorage.getItem('vk-search-history')||'[]');items=[term,...items.filter(x=>x!==term)].slice(0,8);localStorage.setItem('vk-search-history',JSON.stringify(items));renderHistory();let params=new URLSearchParams({q:term});let suffix=category==='images'?'&iax=images&ia=images':category==='news'?'&iar=news&ia=news':category==='videos'?'&iax=videos&ia=videos':'&ia=web';window.open('https://duckduckgo.com/?'+params.toString()+suffix,'_blank','noopener');}
+function renderHistory(){let items=JSON.parse(localStorage.getItem('vk-search-history')||'[]');historyEl.innerHTML=items.length?items.map(x=>'<button type="button"></button>').join(''):'<span class="empty">Your recent searches will appear here.</span>';[...historyEl.querySelectorAll('button')].forEach((b,i)=>{b.textContent=items[i];b.addEventListener('click',()=>{q.value=items[i];search(items[i])})})}
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();search(q.value)});
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.kind;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));if(q.value.trim())search(q.value)}));
+document.getElementById('clear').addEventListener('click',()=>{localStorage.removeItem('vk-search-history');renderHistory()});
+document.getElementById('browseForm').addEventListener('submit',e=>{e.preventDefault();let v=document.getElementById('url').value.trim();if(!v)return;if(!/^https?:\/\//i.test(v))v='https://'+v;try{let u=new URL(v);if(!['http:','https:'].includes(u.protocol))throw 0;window.open(u.href,'_blank','noopener')}catch{alert('Please enter a valid website address.')}});
+renderHistory();
+</script></body></html>
